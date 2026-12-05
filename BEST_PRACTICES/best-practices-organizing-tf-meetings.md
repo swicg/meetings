@@ -48,6 +48,11 @@ focuses on the organizational aspects. We can create more documents covering oth
 * The task force lead shares that document in the meeting chat and identifies one or more people who will help with
   taking notes.
 
+* Some attendees may prefer to contribute to the meeting through text chat instead of speaking up (e.g.
+  because they are not native English speakers). The attendees should pay attention to such contributions in the
+  chat, and make sure the contribution from the chat is heard. Meeting notes should include substantive
+  contributions from the chat.
+
 * Alternatively, or in addition, the meeting can be recorded. The recording and/or automated transcript
   of the recording is then published.
 
