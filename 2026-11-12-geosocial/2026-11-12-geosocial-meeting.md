@@ -18,13 +18,6 @@ Followup
 
 ## Previously
  - 2026-09-10 - https://github.com/swicg/meetings/blob/main/2026-09-10-geosocial/2026-09-10-geosocial-meeting.md
- - 2026-07-09 - https://hedgedoc.socialweb.coop/hNLDxDqoQPaFlOf4aJ4E8g
- - 2026-06-11 - https://hedgedoc.socialweb.coop/MAEv41HOTCG3-6cmjBaqDQ
- - 2026-05-14 - https://hedgedoc.socialweb.coop/qWFxbFVJRm-nz1HFmXMWVA
- - 2026-01-08 - https://hedgedoc.socialweb.coop/vuhsL2VDQxa64yJirqBNKA
- - 2025-10-09 - https://hedgedoc.socialweb.coop/jUvM9eltQP6NvaYJNn81Dg
- - 2025-05-08 - https://hedgedoc.socialweb.coop/SB4ZbLhfSXSy8oQjiSPP1w
- - 2025-03-11 - https://hedgedoc.socialweb.coop/dbAqNA4cRI2pQ4jn2HUlWQ
 
 ## Agenda
 
